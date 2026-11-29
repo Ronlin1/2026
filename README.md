@@ -1428,6 +1428,8 @@ If you want to contribute, follow the instructions in the Contributing file
 - [ ] Sara Davies Young Entrepreneurs Academy 2027: Win a £1,000 Business Development Bursary, Expert Coaching an... https://opportunitiesforyouth.org/2026/11/27/sara-davies-young-entrepreneurs-academy-2027-win-a-1000-business-development-bursary-expert-coaching-and-six-months-of-mentoring-in-the-uk/ DEC 15
 - [ ] The AI Diffusion Pathways for Agriculture Program 2026/2027 https://www.opportunitiesforafricans.com/the-ai-diffusion-pathways-for-agriculture-program-2026-2027-for-agritech-ventures/ DEC 12
 - [ ] Eastern Partnership Civil Society Fellowship Programme 2027 https://opportunitiesforyouth.org/2026/11/27/eastern-partnership-civil-society-fellowship-programme-2027/ DEC 8
+- [ ] The 1954 Project Luminary Award 2026: Apply for $1 Million in Unrestricted Funding and Three Years of Strat... https://opportunitiesforyouth.org/2026/11/29/the-1954-project-luminary-award-2026-apply-for-1-million-in-unrestricted-funding-and-three-years-of-strategic-support-for-education-leaders/ DEC 4
+- [ ] Samsung Solve for Tomorrow 2026–2027 Competition: Win Up to $50,000 for Your School Through STEM and AI Inn... https://opportunitiesforyouth.org/2026/11/29/samsung-solve-for-tomorrow-2026-2027-competition-win-up-to-50000-for-your-school-through-stem-and-ai-innovation/ DEC 4
 
 </details>
 
