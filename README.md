@@ -1430,6 +1430,8 @@ If you want to contribute, follow the instructions in the Contributing file
 - [ ] Eastern Partnership Civil Society Fellowship Programme 2027 https://opportunitiesforyouth.org/2026/11/27/eastern-partnership-civil-society-fellowship-programme-2027/ DEC 8
 - [ ] The 1954 Project Luminary Award 2026: Apply for $1 Million in Unrestricted Funding and Three Years of Strat... https://opportunitiesforyouth.org/2026/11/29/the-1954-project-luminary-award-2026-apply-for-1-million-in-unrestricted-funding-and-three-years-of-strategic-support-for-education-leaders/ DEC 4
 - [ ] Samsung Solve for Tomorrow 2026–2027 Competition: Win Up to $50,000 for Your School Through STEM and AI Inn... https://opportunitiesforyouth.org/2026/11/29/samsung-solve-for-tomorrow-2026-2027-competition-win-up-to-50000-for-your-school-through-stem-and-ai-innovation/ DEC 4
+- [ ] UNESCO Thailand Is Recruiting an Education Statistics Officer in Bangkok: International UN Volunteer Opport... https://opportunitiesforyouth.org/2026/11/29/unesco-thailand-is-recruiting-an-education-statistics-officer-in-bangkok-international-un-volunteer-opportunity-for-experienced-education-and-data-professionals/ DEC 18
+- [ ] The Mono Fellowship Programme 2027 https://www.opportunitiesforafricans.com/the-mono-fellowship-programme-2027/ DEC 27
 
 </details>
 
