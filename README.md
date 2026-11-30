@@ -1349,6 +1349,8 @@ If you want to contribute, follow the instructions in the Contributing file
 - [ ] UN Global Youth Network for Human Rights: Join a Worldwide Network and Share Your Views on Human Rights Cities https://opportunitiesforyouth.org/2026/11/26/un-global-youth-network-for-human-rights-join-a-worldwide-network-and-share-your-views-on-human-rights-cities/ NOV 30
 - [ ] 2027 Congressional Leadership Academy for Foster Youth: Six-Month Leadership Program to Advocate for Child... https://opportunitiesforyouth.org/2026/11/27/2027-congressional-leadership-academy-for-foster-youth-six-month-leadership-program-to-advocate-for-child-welfare-reform-in-washington-dc/ NOV 27
 - [ ] The Nigerian Bottling Company Technical Trainee Program 2027 https://www.opportunitiesforafricans.com/the-nigerian-bottling-company-nbc-technical-trainee-program-2027/ NOV 27
+- [ ] UNDP Administrative Support Intern 2026 in Ghana https://opportunitiesforyouth.org/2026/11/30/undp-administrative-support-intern-2026-in-ghana/ NOV 30
+- [ ] UNDP Energy Specialist Job in Rome, Italy 2026: Apply for an International Energy and Climate Development P... https://opportunitiesforyouth.org/2026/11/30/undp-energy-specialist-job-in-rome-italy-2026-apply-for-an-international-energy-and-climate-development-position/ NOV 30
 
 </details>
 
