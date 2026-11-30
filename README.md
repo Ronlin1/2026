@@ -1436,6 +1436,8 @@ If you want to contribute, follow the instructions in the Contributing file
 - [ ] The Mono Fellowship Programme 2027 https://www.opportunitiesforafricans.com/the-mono-fellowship-programme-2027/ DEC 27
 - [ ] Apply Now: Essential Grant Writing Skills Programme (Africa) https://www2.fundsforngos.org/fellowships/apply-now-essential-grant-writing-skills-programme-africa/ DEC 12
 - [ ] Burger King Scholars Program https://www2.fundsforngos.org/fellowships/applications-open-for-burger-king-scholars-program/ DEC 12
+- [ ] The Sankofa Fusion Residency II Program 2027 https://www.opportunitiesforafricans.com/the-sankofa-fusion-residency-ii-program-2027/ DEC 3
+- [ ] Global Youth Leadership Opportunity 2027: Parliament of the World’s Religions Opens Applications for Youth... https://opportunitiesforyouth.org/2026/11/30/global-youth-leadership-opportunity-2027-parliament-of-the-worlds-religions-opens-applications-for-youth-ambassador-program/ DEC 5
 
 </details>
 
