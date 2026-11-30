@@ -1432,6 +1432,8 @@ If you want to contribute, follow the instructions in the Contributing file
 - [ ] Samsung Solve for Tomorrow 2026–2027 Competition: Win Up to $50,000 for Your School Through STEM and AI Inn... https://opportunitiesforyouth.org/2026/11/29/samsung-solve-for-tomorrow-2026-2027-competition-win-up-to-50000-for-your-school-through-stem-and-ai-innovation/ DEC 4
 - [ ] UNESCO Thailand Is Recruiting an Education Statistics Officer in Bangkok: International UN Volunteer Opport... https://opportunitiesforyouth.org/2026/11/29/unesco-thailand-is-recruiting-an-education-statistics-officer-in-bangkok-international-un-volunteer-opportunity-for-experienced-education-and-data-professionals/ DEC 18
 - [ ] The Mono Fellowship Programme 2027 https://www.opportunitiesforafricans.com/the-mono-fellowship-programme-2027/ DEC 27
+- [ ] Apply Now: Essential Grant Writing Skills Programme (Africa) https://www2.fundsforngos.org/fellowships/apply-now-essential-grant-writing-skills-programme-africa/ DEC 12
+- [ ] Burger King Scholars Program https://www2.fundsforngos.org/fellowships/applications-open-for-burger-king-scholars-program/ DEC 12
 
 </details>
 
