@@ -1438,6 +1438,8 @@ If you want to contribute, follow the instructions in the Contributing file
 - [ ] Burger King Scholars Program https://www2.fundsforngos.org/fellowships/applications-open-for-burger-king-scholars-program/ DEC 12
 - [ ] The Sankofa Fusion Residency II Program 2027 https://www.opportunitiesforafricans.com/the-sankofa-fusion-residency-ii-program-2027/ DEC 3
 - [ ] Global Youth Leadership Opportunity 2027: Parliament of the World’s Religions Opens Applications for Youth... https://opportunitiesforyouth.org/2026/11/30/global-youth-leadership-opportunity-2027-parliament-of-the-worlds-religions-opens-applications-for-youth-ambassador-program/ DEC 5
+- [ ] Kenya Revenue Authority Announces 2027 Internship, Pupillage and Industrial Attachment Opportunities: Apply... https://opportunitiesforyouth.org/2026/11/30/kenya-revenue-authority-kra-announces-2027-internship-pupillage-and-industrial-attachment-opportunities-apply-for-the-january-2027-intake-before-the-december-14-deadline/ DEC 11
+- [ ] Call for Proposals: Tied Financial Donations for the Reconstruction (Syria) https://www2.fundsforngos.org/fellowships/call-for-proposals-tied-financial-donations-for-the-reconstruction-syria/ DEC 28
 
 </details>
 
