@@ -1445,6 +1445,8 @@ If you want to contribute, follow the instructions in the Contributing file
 - [ ] Vital Strategies Consulting Opportunities 2026–2027: Consultancy Roles and Requests for Proposals in Global... https://opportunitiesforyouth.org/2026/12/01/vital-strategies-consulting-opportunities-2026-2027-consultancy-roles-and-requests-for-proposals-in-global-public-health-road-safety-tobacco-control-and-strategic-communications/ DEC 3
 - [ ] United Nations ECA Senior Fellowship Programme 2027 https://opportunitydesk.org/2026/12/01/united-nations-eca-senior-fellowship-programme-2027/ DEC 6
 - [ ] EU–India Young Leaders Exchange Programme https://www2.fundsforngos.org/fellowships/call-for-applications-eu-india-young-leaders-exchange-programme/ DEC 8
+- [ ] PhD Fellowship in Energy and Climate Economics 2027 at University of Barcelona, Spain | €20,000 Annual Sala... https://opportunitiesforyouth.org/2026/12/02/phd-fellowship-in-energy-and-climate-economics-2027-at-university-of-barcelona-spain-e20000-annual-salary-fully-funded-research-opportunity/ DEC 8
+- [ ] PhD Fellowship in 3D Technology and Artificial Intelligence in Prosthetic Care – STEP Project https://www2.fundsforngos.org/fellowships/phd-fellowship-in-3d-technology-and-artificial-intelligence-in-prosthetic-care-step-project-tanzania/ DEC 9
 
 </details>
 
