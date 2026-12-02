@@ -1449,6 +1449,8 @@ If you want to contribute, follow the instructions in the Contributing file
 - [ ] PhD Fellowship in 3D Technology and Artificial Intelligence in Prosthetic Care – STEP Project https://www2.fundsforngos.org/fellowships/phd-fellowship-in-3d-technology-and-artificial-intelligence-in-prosthetic-care-step-project-tanzania/ DEC 9
 - [ ] Parliament Youth Ambassador Program 2027 https://opportunitydesk.org/2026/12/02/parliament-youth-ambassador-program-2027/ DEC 5
 - [ ] The AstraZeneca Young Health Programme 2027 AFS Youth Assembly Scholarships for young Leaders worldwide https://www.opportunitiesforafricans.com/the-astrazeneca-young-health-programme-2027-afs-youth-assembly-scholarships/ DEC 12
+- [ ] CFAs: Winter Resilience of Women’s Business Mini-Grant (Ukraine) https://www2.fundsforngos.org/fellowships/cfas-winter-resilience-of-womens-business-mini-grant-ukraine/ DEC 2
+- [ ] 2027 Ocean Decade Conference in Rio de Janeiro, Brazil: Registration, Travel Support, Key Dates and Partici... https://opportunitiesforyouth.org/2026/12/02/2027-ocean-decade-conference-in-rio-de-janeiro-brazil-registration-travel-support-key-dates-and-participation-opportunities/ DEC 2
 
 </details>
 
