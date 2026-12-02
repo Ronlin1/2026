@@ -1447,6 +1447,8 @@ If you want to contribute, follow the instructions in the Contributing file
 - [ ] EU–India Young Leaders Exchange Programme https://www2.fundsforngos.org/fellowships/call-for-applications-eu-india-young-leaders-exchange-programme/ DEC 8
 - [ ] PhD Fellowship in Energy and Climate Economics 2027 at University of Barcelona, Spain | €20,000 Annual Sala... https://opportunitiesforyouth.org/2026/12/02/phd-fellowship-in-energy-and-climate-economics-2027-at-university-of-barcelona-spain-e20000-annual-salary-fully-funded-research-opportunity/ DEC 8
 - [ ] PhD Fellowship in 3D Technology and Artificial Intelligence in Prosthetic Care – STEP Project https://www2.fundsforngos.org/fellowships/phd-fellowship-in-3d-technology-and-artificial-intelligence-in-prosthetic-care-step-project-tanzania/ DEC 9
+- [ ] Parliament Youth Ambassador Program 2027 https://opportunitydesk.org/2026/12/02/parliament-youth-ambassador-program-2027/ DEC 5
+- [ ] The AstraZeneca Young Health Programme 2027 AFS Youth Assembly Scholarships for young Leaders worldwide https://www.opportunitiesforafricans.com/the-astrazeneca-young-health-programme-2027-afs-youth-assembly-scholarships/ DEC 12
 
 </details>
 
