@@ -1441,6 +1441,8 @@ If you want to contribute, follow the instructions in the Contributing file
 - [ ] Kenya Revenue Authority Announces 2027 Internship, Pupillage and Industrial Attachment Opportunities: Apply... https://opportunitiesforyouth.org/2026/11/30/kenya-revenue-authority-kra-announces-2027-internship-pupillage-and-industrial-attachment-opportunities-apply-for-the-january-2027-intake-before-the-december-14-deadline/ DEC 11
 - [ ] Call for Proposals: Tied Financial Donations for the Reconstruction (Syria) https://www2.fundsforngos.org/fellowships/call-for-proposals-tied-financial-donations-for-the-reconstruction-syria/ DEC 28
 - [ ] The United Nations Economic Commission for Africa Senior Fellowship Programme 2026 https://www.opportunitiesforafricans.com/the-united-nations-economic-commission-for-africa-uneca-senior-fellowship-programme-2026/ DEC 6
+- [ ] Fusion Residency Programme 2027 https://opportunitydesk.org/2026/12/01/fusion-residency-programme-2027/ DEC 3
+- [ ] Vital Strategies Consulting Opportunities 2026–2027: Consultancy Roles and Requests for Proposals in Global... https://opportunitiesforyouth.org/2026/12/01/vital-strategies-consulting-opportunities-2026-2027-consultancy-roles-and-requests-for-proposals-in-global-public-health-road-safety-tobacco-control-and-strategic-communications/ DEC 3
 
 </details>
 
