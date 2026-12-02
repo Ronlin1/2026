@@ -1443,6 +1443,8 @@ If you want to contribute, follow the instructions in the Contributing file
 - [ ] The United Nations Economic Commission for Africa Senior Fellowship Programme 2026 https://www.opportunitiesforafricans.com/the-united-nations-economic-commission-for-africa-uneca-senior-fellowship-programme-2026/ DEC 6
 - [ ] Fusion Residency Programme 2027 https://opportunitydesk.org/2026/12/01/fusion-residency-programme-2027/ DEC 3
 - [ ] Vital Strategies Consulting Opportunities 2026–2027: Consultancy Roles and Requests for Proposals in Global... https://opportunitiesforyouth.org/2026/12/01/vital-strategies-consulting-opportunities-2026-2027-consultancy-roles-and-requests-for-proposals-in-global-public-health-road-safety-tobacco-control-and-strategic-communications/ DEC 3
+- [ ] United Nations ECA Senior Fellowship Programme 2027 https://opportunitydesk.org/2026/12/01/united-nations-eca-senior-fellowship-programme-2027/ DEC 6
+- [ ] EU–India Young Leaders Exchange Programme https://www2.fundsforngos.org/fellowships/call-for-applications-eu-india-young-leaders-exchange-programme/ DEC 8
 
 </details>
 
