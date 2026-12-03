@@ -1459,6 +1459,8 @@ If you want to contribute, follow the instructions in the Contributing file
 - [ ] WHO Call for Early-Career Professionals in Sexual and Reproductive Health and Rights 2026: Opportunity for... https://opportunitiesforyouth.org/2026/12/03/who-call-for-early-career-professionals-in-sexual-and-reproductive-health-and-rights-2026-opportunity-for-young-professionals-aged-18-30-to-join-hrp-advisory-bodies/ DEC 5
 - [ ] Duolingo University Access Programme for Bachelor Degrees 2027 https://opportunitydesk.org/2026/12/03/duolingo-university-access-programme-for-bachelor-degrees-2027/ DEC 8
 - [ ] The UNHCR Duolingo University Access Programme 2027 for Bachelor’s degrees. https://www.opportunitiesforafricans.com/the-unhcr-duolingo-university-access-programme-2027-for-bachelors-degrees/ DEC 10
+- [ ] The Africa Finance Corporation 2027 Summer Internship Programme for young Africans https://www.opportunitiesforafricans.com/the-africa-finance-corporation-afc-2027-summer-internship-programme/ DEC 15
+- [ ] Future Action Summit 2027 in Paris, France (FAS France 2027) https://scholarshipscorner.website/future-action-summit-2027-in-paris-france/ DEC 17
 
 </details>
 
