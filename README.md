@@ -1453,6 +1453,8 @@ If you want to contribute, follow the instructions in the Contributing file
 - [ ] 2027 Ocean Decade Conference in Rio de Janeiro, Brazil: Registration, Travel Support, Key Dates and Partici... https://opportunitiesforyouth.org/2026/12/02/2027-ocean-decade-conference-in-rio-de-janeiro-brazil-registration-travel-support-key-dates-and-participation-opportunities/ DEC 2
 - [ ] Airbnb and American Farmland Trust Launch $10,000 Farm to Stay Grant: Funding for Farmers to Expand Agritou... https://opportunitiesforyouth.org/2026/12/02/airbnb-and-american-farmland-trust-launch-10000-farm-to-stay-grant-funding-for-farmers-to-expand-agritourism-and-farm-based-tourism/ DEC 3
 - [ ] UNIDIR Researcher and Associate Researcher Jobs 2026: Two Full-Time AI Research Positions in Geneva, Switze... https://opportunitiesforyouth.org/2026/12/03/unidir-researcher-and-associate-researcher-jobs-2026-two-full-time-ai-research-positions-in-geneva-switzerland/ DEC 3
+- [ ] World Food Programme Partnerships Internship 2026 in London, UK: 8-Month Paid Internship with a Monthly Sti... https://opportunitiesforyouth.org/2026/12/03/world-food-programme-wfp-partnerships-internship-2026-in-london-uk-8-month-paid-internship-with-a-monthly-stipend-of-up-to-us1000/ DEC 4
+- [ ] Arctic Youth Dialogue 2027 in Iceland: Fully Funded Opportunity for Young People Aged 18–35 to Shape the Fu... https://opportunitiesforyouth.org/2026/12/03/arctic-youth-dialogue-2027-in-iceland-fully-funded-opportunity-for-young-people-aged-18-35-to-shape-the-future-of-the-arctic/ DEC 5
 
 </details>
 
