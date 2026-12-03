@@ -1457,6 +1457,8 @@ If you want to contribute, follow the instructions in the Contributing file
 - [ ] Arctic Youth Dialogue 2027 in Iceland: Fully Funded Opportunity for Young People Aged 18–35 to Shape the Fu... https://opportunitiesforyouth.org/2026/12/03/arctic-youth-dialogue-2027-in-iceland-fully-funded-opportunity-for-young-people-aged-18-35-to-shape-the-future-of-the-arctic/ DEC 5
 - [ ] EIB Traineeship 2027 in Luxembourg: Apply for a 5-Month European Investment Bank Trainee Opportunity in Tra... https://opportunitiesforyouth.org/2026/12/03/eib-traineeship-2027-in-luxembourg-apply-for-a-5-month-european-investment-bank-trainee-opportunity-in-transport-and-road-infrastructure/ DEC 5
 - [ ] WHO Call for Early-Career Professionals in Sexual and Reproductive Health and Rights 2026: Opportunity for... https://opportunitiesforyouth.org/2026/12/03/who-call-for-early-career-professionals-in-sexual-and-reproductive-health-and-rights-2026-opportunity-for-young-professionals-aged-18-30-to-join-hrp-advisory-bodies/ DEC 5
+- [ ] Duolingo University Access Programme for Bachelor Degrees 2027 https://opportunitydesk.org/2026/12/03/duolingo-university-access-programme-for-bachelor-degrees-2027/ DEC 8
+- [ ] The UNHCR Duolingo University Access Programme 2027 for Bachelor’s degrees. https://www.opportunitiesforafricans.com/the-unhcr-duolingo-university-access-programme-2027-for-bachelors-degrees/ DEC 10
 
 </details>
 
