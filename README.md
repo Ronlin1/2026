@@ -1451,6 +1451,8 @@ If you want to contribute, follow the instructions in the Contributing file
 - [ ] The AstraZeneca Young Health Programme 2027 AFS Youth Assembly Scholarships for young Leaders worldwide https://www.opportunitiesforafricans.com/the-astrazeneca-young-health-programme-2027-afs-youth-assembly-scholarships/ DEC 12
 - [ ] CFAs: Winter Resilience of Women’s Business Mini-Grant (Ukraine) https://www2.fundsforngos.org/fellowships/cfas-winter-resilience-of-womens-business-mini-grant-ukraine/ DEC 2
 - [ ] 2027 Ocean Decade Conference in Rio de Janeiro, Brazil: Registration, Travel Support, Key Dates and Partici... https://opportunitiesforyouth.org/2026/12/02/2027-ocean-decade-conference-in-rio-de-janeiro-brazil-registration-travel-support-key-dates-and-participation-opportunities/ DEC 2
+- [ ] Airbnb and American Farmland Trust Launch $10,000 Farm to Stay Grant: Funding for Farmers to Expand Agritou... https://opportunitiesforyouth.org/2026/12/02/airbnb-and-american-farmland-trust-launch-10000-farm-to-stay-grant-funding-for-farmers-to-expand-agritourism-and-farm-based-tourism/ DEC 3
+- [ ] UNIDIR Researcher and Associate Researcher Jobs 2026: Two Full-Time AI Research Positions in Geneva, Switze... https://opportunitiesforyouth.org/2026/12/03/unidir-researcher-and-associate-researcher-jobs-2026-two-full-time-ai-research-positions-in-geneva-switzerland/ DEC 3
 
 </details>
 
