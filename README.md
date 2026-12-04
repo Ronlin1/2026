@@ -1461,6 +1461,8 @@ If you want to contribute, follow the instructions in the Contributing file
 - [ ] The UNHCR Duolingo University Access Programme 2027 for Bachelor’s degrees. https://www.opportunitiesforafricans.com/the-unhcr-duolingo-university-access-programme-2027-for-bachelors-degrees/ DEC 10
 - [ ] The Africa Finance Corporation 2027 Summer Internship Programme for young Africans https://www.opportunitiesforafricans.com/the-africa-finance-corporation-afc-2027-summer-internship-programme/ DEC 15
 - [ ] Future Action Summit 2027 in Paris, France (FAS France 2027) https://scholarshipscorner.website/future-action-summit-2027-in-paris-france/ DEC 17
+- [ ] Call for Proposals: Spotlight Initiative Africa Regional Programme to End Violence Against Women and Girls https://www2.fundsforngos.org/fellowships/call-for-proposals-spotlight-initiative-africa-regional-programme-to-end-violence-against-women-and-girls-ethiopia/ DEC 12
+- [ ] Call for ReLOaD3 Public Call for Civil Society Project Proposals in Kalesija https://www2.fundsforngos.org/fellowships/call-for-reload3-public-call-for-civil-society-project-proposals-in-kalesija-bosnia-and-herzegovina/ DEC 27
 
 </details>
 
