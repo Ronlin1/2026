@@ -1469,6 +1469,8 @@ If you want to contribute, follow the instructions in the Contributing file
 - [ ] CFAs: Small Grant to CSOs/CBOs for Community Forest Restoration and Sustainable Livelihoods https://www2.fundsforngos.org/fellowships/cfas-small-grant-to-csos-cbos-for-community-forest-restoration-and-sustainable-livelihoods-liberia/ DEC 7
 - [ ] Small Grant for Community Forest Restoration and Sustainable Livelihoods in Liberia https://www2.fundsforngos.org/fellowships/small-grant-for-community-forest-restoration-and-sustainable-livelihoods-in-liberia/ DEC 7
 - [ ] CFAs: Enterprise Capacity Building for Trade – ECoWYERT Tiers 1 and 2 (Botswana) https://www2.fundsforngos.org/fellowships/cfas-enterprise-capacity-building-for-trade-ecowyert-tiers-1-and-2-botswana/ DEC 9
+- [ ] RFPs: Enterprise Capacity Building for Trade – ECoWYERT – Tiers 3 and 4 https://www2.fundsforngos.org/fellowships/rfps-enterprise-capacity-building-for-trade-ecowyert-tiers-3-and-4-botswana/ DEC 9
+- [ ] WTO Announces 2027 Internship Opportunities in Switzerland: Apply for Intellectual Property, Government Pro... https://opportunitiesforyouth.org/2026/12/03/wto-announces-2027-internship-opportunities-in-switzerland-apply-for-intellectual-property-government-procurement-competition-policy-and-procurement-internship/ DEC 10
 
 </details>
 
