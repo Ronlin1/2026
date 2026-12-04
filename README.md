@@ -1463,6 +1463,8 @@ If you want to contribute, follow the instructions in the Contributing file
 - [ ] Future Action Summit 2027 in Paris, France (FAS France 2027) https://scholarshipscorner.website/future-action-summit-2027-in-paris-france/ DEC 17
 - [ ] Call for Proposals: Spotlight Initiative Africa Regional Programme to End Violence Against Women and Girls https://www2.fundsforngos.org/fellowships/call-for-proposals-spotlight-initiative-africa-regional-programme-to-end-violence-against-women-and-girls-ethiopia/ DEC 12
 - [ ] Call for ReLOaD3 Public Call for Civil Society Project Proposals in Kalesija https://www2.fundsforngos.org/fellowships/call-for-reload3-public-call-for-civil-society-project-proposals-in-kalesija-bosnia-and-herzegovina/ DEC 27
+- [ ] RFAs: Women-Led and Women-Focused CSO/NGO Capacity Building Program and Young Women Leaders https://www2.fundsforngos.org/fellowships/rfas-women-led-and-women-focused-cso-ngo-capacity-building-program-and-young-women-leaders-afghanistan/ DEC 6
+- [ ] Apply Now: Small Grant to CSOs/CBOs to implement a Green Edina Project (Liberia) https://www2.fundsforngos.org/fellowships/apply-now-small-grant-to-csos-cbos-to-implement-a-green-edina-project-liberia/ DEC 7
 
 </details>
 
