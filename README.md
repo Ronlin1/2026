@@ -1465,6 +1465,8 @@ If you want to contribute, follow the instructions in the Contributing file
 - [ ] Call for ReLOaD3 Public Call for Civil Society Project Proposals in Kalesija https://www2.fundsforngos.org/fellowships/call-for-reload3-public-call-for-civil-society-project-proposals-in-kalesija-bosnia-and-herzegovina/ DEC 27
 - [ ] RFAs: Women-Led and Women-Focused CSO/NGO Capacity Building Program and Young Women Leaders https://www2.fundsforngos.org/fellowships/rfas-women-led-and-women-focused-cso-ngo-capacity-building-program-and-young-women-leaders-afghanistan/ DEC 6
 - [ ] Apply Now: Small Grant to CSOs/CBOs to implement a Green Edina Project (Liberia) https://www2.fundsforngos.org/fellowships/apply-now-small-grant-to-csos-cbos-to-implement-a-green-edina-project-liberia/ DEC 7
+- [ ] Call for Proposals: Ecosystem-Based Adaptation and Resilient Rural Livelihoods Project https://www2.fundsforngos.org/fellowships/call-for-proposals-ecosystem-based-adaptation-and-resilient-rural-livelihoods-project-liberia/ DEC 7
+- [ ] CFAs: Small Grant to CSOs/CBOs for Community Forest Restoration and Sustainable Livelihoods https://www2.fundsforngos.org/fellowships/cfas-small-grant-to-csos-cbos-for-community-forest-restoration-and-sustainable-livelihoods-liberia/ DEC 7
 
 </details>
 
