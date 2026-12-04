@@ -1467,6 +1467,8 @@ If you want to contribute, follow the instructions in the Contributing file
 - [ ] Apply Now: Small Grant to CSOs/CBOs to implement a Green Edina Project (Liberia) https://www2.fundsforngos.org/fellowships/apply-now-small-grant-to-csos-cbos-to-implement-a-green-edina-project-liberia/ DEC 7
 - [ ] Call for Proposals: Ecosystem-Based Adaptation and Resilient Rural Livelihoods Project https://www2.fundsforngos.org/fellowships/call-for-proposals-ecosystem-based-adaptation-and-resilient-rural-livelihoods-project-liberia/ DEC 7
 - [ ] CFAs: Small Grant to CSOs/CBOs for Community Forest Restoration and Sustainable Livelihoods https://www2.fundsforngos.org/fellowships/cfas-small-grant-to-csos-cbos-for-community-forest-restoration-and-sustainable-livelihoods-liberia/ DEC 7
+- [ ] Small Grant for Community Forest Restoration and Sustainable Livelihoods in Liberia https://www2.fundsforngos.org/fellowships/small-grant-for-community-forest-restoration-and-sustainable-livelihoods-in-liberia/ DEC 7
+- [ ] CFAs: Enterprise Capacity Building for Trade – ECoWYERT Tiers 1 and 2 (Botswana) https://www2.fundsforngos.org/fellowships/cfas-enterprise-capacity-building-for-trade-ecowyert-tiers-1-and-2-botswana/ DEC 9
 
 </details>
 
