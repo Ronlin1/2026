@@ -1475,6 +1475,8 @@ If you want to contribute, follow the instructions in the Contributing file
 - [ ] The Sèmè City NEXT IMPACT Programme 2026 https://www.opportunitiesforafricans.com/the-seme-city-next-impact-programme-2026/ DEC 11
 - [ ] Workshop and Public Roundtable of the Bi-regional Pact on Care https://www2.fundsforngos.org/fellowships/apply-for-workshop-and-public-roundtable-of-the-bi-regional-pact-on-care/ DEC 12
 - [ ] Call for Proposals: Strengthening Civil Society Engagement, Advocacy and Women’s Rights Movement Building u... https://www2.fundsforngos.org/fellowships/call-for-proposals-strengthening-civil-society-engagement-advocacy-and-womens-rights-movement-building-under-siarp-2-0/ DEC 13
+- [ ] WIPO Young Experts Program 2027–2028: Eligibility, Benefits and How to Apply https://opportunitiesforyouth.org/2026/12/05/wipo-young-experts-program-2027-2028-eligibility-benefits-and-how-to-apply/ DEC 14
+- [ ] Mini Grants for Disability Rights Advocacy (Uganda) https://www2.fundsforngos.org/fellowships/call-for-applications-mini-grants-for-disability-rights-advocacy-uganda/ DEC 15
 
 </details>
 
