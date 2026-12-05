@@ -1479,6 +1479,8 @@ If you want to contribute, follow the instructions in the Contributing file
 - [ ] Mini Grants for Disability Rights Advocacy (Uganda) https://www2.fundsforngos.org/fellowships/call-for-applications-mini-grants-for-disability-rights-advocacy-uganda/ DEC 15
 - [ ] DST NIDHI-iTBI Ignition Grant for Innovators (India) https://www2.fundsforngos.org/fellowships/call-for-applications-dst-nidhi-itbi-ignition-grant-for-innovators-india/ DEC 22
 - [ ] African Migration & Health Policy Dialogue and Training Workshop, Addis Ababa, March 2027 https://opportunitiesforyouth.org/2026/12/05/call-for-applications-fully-funded-african-migration-health-policy-dialogue-and-training-workshop-addis-ababa-march-2027/ DEC 27
+- [ ] Service Area Competition HRSA-27-006 for Health Centers (United States) https://www2.fundsforngos.org/fellowships/apply-for-service-area-competition-hrsa-27-006-for-health-centers-united-states/ DEC 27
+- [ ] HEC Undergraduate Semester Exchange Program 2027 (Fully Funded) https://scholarshipscorner.website/hec-undergraduate-semester-exchange-program/ DEC 28
 
 </details>
 
