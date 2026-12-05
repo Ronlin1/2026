@@ -1477,6 +1477,8 @@ If you want to contribute, follow the instructions in the Contributing file
 - [ ] Call for Proposals: Strengthening Civil Society Engagement, Advocacy and Women’s Rights Movement Building u... https://www2.fundsforngos.org/fellowships/call-for-proposals-strengthening-civil-society-engagement-advocacy-and-womens-rights-movement-building-under-siarp-2-0/ DEC 13
 - [ ] WIPO Young Experts Program 2027–2028: Eligibility, Benefits and How to Apply https://opportunitiesforyouth.org/2026/12/05/wipo-young-experts-program-2027-2028-eligibility-benefits-and-how-to-apply/ DEC 14
 - [ ] Mini Grants for Disability Rights Advocacy (Uganda) https://www2.fundsforngos.org/fellowships/call-for-applications-mini-grants-for-disability-rights-advocacy-uganda/ DEC 15
+- [ ] DST NIDHI-iTBI Ignition Grant for Innovators (India) https://www2.fundsforngos.org/fellowships/call-for-applications-dst-nidhi-itbi-ignition-grant-for-innovators-india/ DEC 22
+- [ ] African Migration & Health Policy Dialogue and Training Workshop, Addis Ababa, March 2027 https://opportunitiesforyouth.org/2026/12/05/call-for-applications-fully-funded-african-migration-health-policy-dialogue-and-training-workshop-addis-ababa-march-2027/ DEC 27
 
 </details>
 
