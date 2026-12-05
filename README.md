@@ -1473,6 +1473,8 @@ If you want to contribute, follow the instructions in the Contributing file
 - [ ] WTO Announces 2027 Internship Opportunities in Switzerland: Apply for Intellectual Property, Government Pro... https://opportunitiesforyouth.org/2026/12/03/wto-announces-2027-internship-opportunities-in-switzerland-apply-for-intellectual-property-government-procurement-competition-policy-and-procurement-internship/ DEC 10
 - [ ] The Google Play x Unity Game Developer Training Program 2027 https://www.opportunitiesforafricans.com/the-google-play-x-unity-game-developer-training-program-2027-for-african-game-developers/ DEC 10
 - [ ] The Sèmè City NEXT IMPACT Programme 2026 https://www.opportunitiesforafricans.com/the-seme-city-next-impact-programme-2026/ DEC 11
+- [ ] Workshop and Public Roundtable of the Bi-regional Pact on Care https://www2.fundsforngos.org/fellowships/apply-for-workshop-and-public-roundtable-of-the-bi-regional-pact-on-care/ DEC 12
+- [ ] Call for Proposals: Strengthening Civil Society Engagement, Advocacy and Women’s Rights Movement Building u... https://www2.fundsforngos.org/fellowships/call-for-proposals-strengthening-civil-society-engagement-advocacy-and-womens-rights-movement-building-under-siarp-2-0/ DEC 13
 
 </details>
 
