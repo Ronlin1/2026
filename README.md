@@ -1471,6 +1471,8 @@ If you want to contribute, follow the instructions in the Contributing file
 - [ ] CFAs: Enterprise Capacity Building for Trade – ECoWYERT Tiers 1 and 2 (Botswana) https://www2.fundsforngos.org/fellowships/cfas-enterprise-capacity-building-for-trade-ecowyert-tiers-1-and-2-botswana/ DEC 9
 - [ ] RFPs: Enterprise Capacity Building for Trade – ECoWYERT – Tiers 3 and 4 https://www2.fundsforngos.org/fellowships/rfps-enterprise-capacity-building-for-trade-ecowyert-tiers-3-and-4-botswana/ DEC 9
 - [ ] WTO Announces 2027 Internship Opportunities in Switzerland: Apply for Intellectual Property, Government Pro... https://opportunitiesforyouth.org/2026/12/03/wto-announces-2027-internship-opportunities-in-switzerland-apply-for-intellectual-property-government-procurement-competition-policy-and-procurement-internship/ DEC 10
+- [ ] The Google Play x Unity Game Developer Training Program 2027 https://www.opportunitiesforafricans.com/the-google-play-x-unity-game-developer-training-program-2027-for-african-game-developers/ DEC 10
+- [ ] The Sèmè City NEXT IMPACT Programme 2026 https://www.opportunitiesforafricans.com/the-seme-city-next-impact-programme-2026/ DEC 11
 
 </details>
 
