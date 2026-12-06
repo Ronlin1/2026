@@ -1482,6 +1482,7 @@ If you want to contribute, follow the instructions in the Contributing file
 - [ ] Service Area Competition HRSA-27-006 for Health Centers (United States) https://www2.fundsforngos.org/fellowships/apply-for-service-area-competition-hrsa-27-006-for-health-centers-united-states/ DEC 27
 - [ ] HEC Undergraduate Semester Exchange Program 2027 (Fully Funded) https://scholarshipscorner.website/hec-undergraduate-semester-exchange-program/ DEC 28
 - [ ] NLNG Undergraduate Scholarship Scheme (UGSS) 2026/2027 https://opportunitydesk.org/2026/12/04/nlng-undergraduate-scholarship-scheme-2026-2027/ DEC 28
+- [ ] WIPO Young Experts Program 2027/2028 https://www.opportunitiesforafricans.com/wipo-young-experts-program-2027-2028/ DEC 14
 
 </details>
 
