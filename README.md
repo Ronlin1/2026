@@ -1483,6 +1483,8 @@ If you want to contribute, follow the instructions in the Contributing file
 - [ ] HEC Undergraduate Semester Exchange Program 2027 (Fully Funded) https://scholarshipscorner.website/hec-undergraduate-semester-exchange-program/ DEC 28
 - [ ] NLNG Undergraduate Scholarship Scheme (UGSS) 2026/2027 https://opportunitydesk.org/2026/12/04/nlng-undergraduate-scholarship-scheme-2026-2027/ DEC 28
 - [ ] WIPO Young Experts Program 2027/2028 https://www.opportunitiesforafricans.com/wipo-young-experts-program-2027-2028/ DEC 14
+- [ ] Sèmè City NEXT IMPACT Program 2027 (up to $7,000) https://opportunitydesk.org/2026/12/07/seme-city-next-impact-program-2027/ DEC 12
+- [ ] WIPO Young Experts Program (YEP) 2027 (Funded) https://opportunitydesk.org/2026/12/07/wipo-young-experts-program-2027/ DEC 14
 
 </details>
 
