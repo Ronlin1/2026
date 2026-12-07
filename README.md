@@ -1487,6 +1487,7 @@ If you want to contribute, follow the instructions in the Contributing file
 - [ ] WIPO Young Experts Program (YEP) 2027 (Funded) https://opportunitydesk.org/2026/12/07/wipo-young-experts-program-2027/ DEC 14
 - [ ] Service Area Competition HRSA-27-113 (United States) https://www2.fundsforngos.org/fellowships/call-for-applications-service-area-competition-hrsa-27-113-united-states/ DEC 27
 - [ ] Open Call: Quiz on Raksha Shakti Atmanirbhar Bharat (India) https://www2.fundsforngos.org/fellowships/open-call-quiz-on-raksha-shakti-atmanirbhar-bharat-india/ DEC 28
+- [ ] UN Economic Commission for Africa Senior Fellowship Programme 2026: Prestigious 6–9 Month Fellowship for Ex... https://opportunitiesforyouth.org/2026/12/07/un-economic-commission-for-africa-eca-senior-fellowship-programme-2026-prestigious-6-9-month-fellowship-for-experienced-african-professionals-in-addis-ababa/ DEC 7
 
 </details>
 
