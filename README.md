@@ -1485,6 +1485,8 @@ If you want to contribute, follow the instructions in the Contributing file
 - [ ] WIPO Young Experts Program 2027/2028 https://www.opportunitiesforafricans.com/wipo-young-experts-program-2027-2028/ DEC 14
 - [ ] Sèmè City NEXT IMPACT Program 2027 (up to $7,000) https://opportunitydesk.org/2026/12/07/seme-city-next-impact-program-2027/ DEC 12
 - [ ] WIPO Young Experts Program (YEP) 2027 (Funded) https://opportunitydesk.org/2026/12/07/wipo-young-experts-program-2027/ DEC 14
+- [ ] Service Area Competition HRSA-27-113 (United States) https://www2.fundsforngos.org/fellowships/call-for-applications-service-area-competition-hrsa-27-113-united-states/ DEC 27
+- [ ] Open Call: Quiz on Raksha Shakti Atmanirbhar Bharat (India) https://www2.fundsforngos.org/fellowships/open-call-quiz-on-raksha-shakti-atmanirbhar-bharat-india/ DEC 28
 
 </details>
 
