@@ -1492,6 +1492,8 @@ If you want to contribute, follow the instructions in the Contributing file
 - [ ] Entries Open for Know India Programme (Denmark) https://www2.fundsforngos.org/fellowships/entries-open-for-know-india-programme-denmark/ DEC 8
 - [ ] Apply Now: Advancing Open Source Digital Public Infrastructure https://www2.fundsforngos.org/fellowships/apply-now-advancing-open-source-digital-public-infrastructure/ DEC 11
 - [ ] Odisha Energy Innovation Challenge & Hackathon (India) https://www2.fundsforngos.org/fellowships/odisha-energy-innovation-challenge-hackathon-india/ DEC 12
+- [ ] UNICEF Canada Youth Advocacy Program 2027 https://opportunitydesk.org/2026/12/08/unicef-canada-youth-advocacy-program-2027/ DEC 14
+- [ ] The International Monetary Fund Research Analyst Program 2027 https://www.opportunitiesforafricans.com/the-international-monetary-fund-imf-research-analyst-program-rap-2027-for-young-professionals/ DEC 28
 
 </details>
 
