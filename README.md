@@ -1490,6 +1490,8 @@ If you want to contribute, follow the instructions in the Contributing file
 - [ ] UN Economic Commission for Africa Senior Fellowship Programme 2026: Prestigious 6–9 Month Fellowship for Ex... https://opportunitiesforyouth.org/2026/12/07/un-economic-commission-for-africa-eca-senior-fellowship-programme-2026-prestigious-6-9-month-fellowship-for-experienced-african-professionals-in-addis-ababa/ DEC 7
 - [ ] CFPs: Know India Programme (Angola) https://www2.fundsforngos.org/fellowships/cfps-know-india-programme-angola/ DEC 8
 - [ ] Entries Open for Know India Programme (Denmark) https://www2.fundsforngos.org/fellowships/entries-open-for-know-india-programme-denmark/ DEC 8
+- [ ] Apply Now: Advancing Open Source Digital Public Infrastructure https://www2.fundsforngos.org/fellowships/apply-now-advancing-open-source-digital-public-infrastructure/ DEC 11
+- [ ] Odisha Energy Innovation Challenge & Hackathon (India) https://www2.fundsforngos.org/fellowships/odisha-energy-innovation-challenge-hackathon-india/ DEC 12
 
 </details>
 
