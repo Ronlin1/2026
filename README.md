@@ -1494,6 +1494,8 @@ If you want to contribute, follow the instructions in the Contributing file
 - [ ] Odisha Energy Innovation Challenge & Hackathon (India) https://www2.fundsforngos.org/fellowships/odisha-energy-innovation-challenge-hackathon-india/ DEC 12
 - [ ] UNICEF Canada Youth Advocacy Program 2027 https://opportunitydesk.org/2026/12/08/unicef-canada-youth-advocacy-program-2027/ DEC 14
 - [ ] The International Monetary Fund Research Analyst Program 2027 https://www.opportunitiesforafricans.com/the-international-monetary-fund-imf-research-analyst-program-rap-2027-for-young-professionals/ DEC 28
+- [ ] ECOWAS Bank for Investment and Development Recruitment 2026: Communication Officer – English Job in Togo |... https://opportunitiesforyouth.org/2026/12/08/ecowas-bank-for-investment-and-development-ebid-recruitment-2026-communication-officer-english-job-in-togo-apply-before-30-december/ DEC 27
+- [ ] UNDP Seoul Policy Centre Internship – Applied Innovation and Technologies Unit https://opportunitydesk.org/2026/12/08/undp-seoul-policy-centre-internship-applied-innovation-and-technologies-unit/ DEC 28
 
 </details>
 
