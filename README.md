@@ -1506,6 +1506,8 @@ If you want to contribute, follow the instructions in the Contributing file
 - [ ] U.S. Mission to the Netherlands Political-Economic Internship 2027: Apply for a 16-Week Diplomatic Internsh... https://opportunitiesforyouth.org/2026/12/09/u-s-mission-to-the-netherlands-political-economic-internship-2027-apply-for-a-16-week-diplomatic-internship-in-the-hague/ DEC 24
 - [ ] FULLY FUNDED GREEN FELLOW PHD SCHOLARSHIPS 2027 AT UNSW SYDNEY, AUSTRALIA: EARN $39,206 ANNUALLY TO RESEARC... https://opportunitiesforyouth.org/2026/12/10/fully-funded-green-fellow-phd-scholarships-2027-at-unsw-sydney-australia-earn-39206-annually-to-research-sustainable-finance-law-and-regulation/ DEC 15
 - [ ] International Monetary Fund Research Analyst Program (RAP) 2027 https://opportunitydesk.org/2026/12/09/imf-research-analyst-program-2027/ DEC 27
+- [ ] ViiV Healthcare Positive Action Fund 2027: Momentum Paediatrics Grants of Up to £300,000 for Community-Base... https://opportunitiesforyouth.org/2026/12/10/viiv-healthcare-positive-action-fund-2027-momentum-paediatrics-grants-of-up-to-300000-for-community-based-hiv-programmes-in-africa/ DEC 21
+- [ ] The UN OHCHR Third Youth Human Rights Challenge 2026 https://www.opportunitiesforafricans.com/the-un-ohchr-third-youth-human-rights-challenge-2026-for-young-leaders-worldwide/ DEC 28
 
 </details>
 
