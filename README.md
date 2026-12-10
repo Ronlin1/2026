@@ -1500,6 +1500,8 @@ If you want to contribute, follow the instructions in the Contributing file
 - [ ] MIT Climate & Energy Prize 2026–2027: Apply for a Global Climate Technology and Energy Innovation Competition https://opportunitiesforyouth.org/2026/12/09/mit-climate-energy-prize-2026-2027-apply-for-a-global-climate-technology-and-energy-innovation-competition/ DEC 9
 - [ ] Micro-Grants for Women and Youth-Led Climate Action in Pakistan https://www2.fundsforngos.org/fellowships/micro-grants-for-women-and-youth-led-climate-action-in-pakistan/ DEC 11
 - [ ] Call for Proposals: Micro-Grants for Women-Led and Youth-Led Climate Action https://www2.fundsforngos.org/fellowships/call-for-proposals-micro-grants-for-women-led-and-youth-led-climate-action-pakistan/ DEC 12
+- [ ] Call for Entries: The Paul Gunther Prize for Inclusive Public Space (US) https://www2.fundsforngos.org/cat/call-for-entries-the-paul-gunther-prize-for-inclusive-public-space-us/ DEC 13
+- [ ] Apply Now: Green RISE East Africa Fellowship Program https://www2.fundsforngos.org/fellowships/apply-now-green-rise-east-africa-fellowship-program/ DEC 19
 
 </details>
 
