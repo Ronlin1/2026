@@ -1504,6 +1504,8 @@ If you want to contribute, follow the instructions in the Contributing file
 - [ ] Apply Now: Green RISE East Africa Fellowship Program https://www2.fundsforngos.org/fellowships/apply-now-green-rise-east-africa-fellowship-program/ DEC 19
 - [ ] SEA BEYOND Multi-Partner Trust Fund Call for Community Projects https://www2.fundsforngos.org/fellowships/apply-for-sea-beyond-multi-partner-trust-fund-call-for-community-projects/ DEC 20
 - [ ] U.S. Mission to the Netherlands Political-Economic Internship 2027: Apply for a 16-Week Diplomatic Internsh... https://opportunitiesforyouth.org/2026/12/09/u-s-mission-to-the-netherlands-political-economic-internship-2027-apply-for-a-16-week-diplomatic-internship-in-the-hague/ DEC 24
+- [ ] FULLY FUNDED GREEN FELLOW PHD SCHOLARSHIPS 2027 AT UNSW SYDNEY, AUSTRALIA: EARN $39,206 ANNUALLY TO RESEARC... https://opportunitiesforyouth.org/2026/12/10/fully-funded-green-fellow-phd-scholarships-2027-at-unsw-sydney-australia-earn-39206-annually-to-research-sustainable-finance-law-and-regulation/ DEC 15
+- [ ] International Monetary Fund Research Analyst Program (RAP) 2027 https://opportunitydesk.org/2026/12/09/imf-research-analyst-program-2027/ DEC 27
 
 </details>
 
