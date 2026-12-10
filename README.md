@@ -1502,6 +1502,8 @@ If you want to contribute, follow the instructions in the Contributing file
 - [ ] Call for Proposals: Micro-Grants for Women-Led and Youth-Led Climate Action https://www2.fundsforngos.org/fellowships/call-for-proposals-micro-grants-for-women-led-and-youth-led-climate-action-pakistan/ DEC 12
 - [ ] Call for Entries: The Paul Gunther Prize for Inclusive Public Space (US) https://www2.fundsforngos.org/cat/call-for-entries-the-paul-gunther-prize-for-inclusive-public-space-us/ DEC 13
 - [ ] Apply Now: Green RISE East Africa Fellowship Program https://www2.fundsforngos.org/fellowships/apply-now-green-rise-east-africa-fellowship-program/ DEC 19
+- [ ] SEA BEYOND Multi-Partner Trust Fund Call for Community Projects https://www2.fundsforngos.org/fellowships/apply-for-sea-beyond-multi-partner-trust-fund-call-for-community-projects/ DEC 20
+- [ ] U.S. Mission to the Netherlands Political-Economic Internship 2027: Apply for a 16-Week Diplomatic Internsh... https://opportunitiesforyouth.org/2026/12/09/u-s-mission-to-the-netherlands-political-economic-internship-2027-apply-for-a-16-week-diplomatic-internship-in-the-hague/ DEC 24
 
 </details>
 
