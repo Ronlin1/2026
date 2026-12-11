@@ -1513,6 +1513,8 @@ If you want to contribute, follow the instructions in the Contributing file
 - [ ] Institute for International and Comparative Law in Africa Postdoctoral Research Fellowship 2027 https://opportunitydesk.org/2026/12/11/icla-postdoctoral-research-fellowship-2027/ DEC 28
 - [ ] 10 Fully Funded Scholarship Closing in December 2026 https://oyaop.com/opportunity/scholarships-and-fellowships/10-fully-funded-scholarship-closing-in-december-2026/ DEC 11
 - [ ] Humboldt Residency Programme 2027 in Germany (Fully Funded) https://oyaop.com/opportunity/scholarships-and-fellowships/humboldt-residency-programme-2027-in-germany-fully-funded/ DEC 11
+- [ ] The Petroleum Authority of Uganda Internship Programme 2027 https://www.opportunitiesforafricans.com/the-petroleum-authority-of-uganda-pau-internship-programme-2027/ DEC 11
+- [ ] Open Call: European and International Governance Programme 2027–2028 https://www2.fundsforngos.org/individuals/open-call-european-and-international-governance-programme-2027-2028-south-africa/ DEC 17
 
 </details>
 
