@@ -1510,6 +1510,7 @@ If you want to contribute, follow the instructions in the Contributing file
 - [ ] The UN OHCHR Third Youth Human Rights Challenge 2026 https://www.opportunitiesforafricans.com/the-un-ohchr-third-youth-human-rights-challenge-2026-for-young-leaders-worldwide/ DEC 28
 - [ ] Become a Woman in STEM Mentor in Kenya 2026: Apply to Inspire and Empower the Next Generation of Women in STEM https://opportunitiesforyouth.org/2026/12/10/become-a-woman-in-stem-mentor-in-kenya-2026-apply-to-inspire-and-empower-the-next-generation-of-women-in-stem/ DEC 28
 - [ ] The University of Pretoria Postdoctoral Research Fellowship 2027 https://www.opportunitiesforafricans.com/the-university-of-pretoria-postdoctoral-research-fellowship-2027/ DEC 28
+- [ ] Institute for International and Comparative Law in Africa Postdoctoral Research Fellowship 2027 https://opportunitydesk.org/2026/12/11/icla-postdoctoral-research-fellowship-2027/ DEC 28
 
 </details>
 
