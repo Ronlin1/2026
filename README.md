@@ -1511,6 +1511,8 @@ If you want to contribute, follow the instructions in the Contributing file
 - [ ] Become a Woman in STEM Mentor in Kenya 2026: Apply to Inspire and Empower the Next Generation of Women in STEM https://opportunitiesforyouth.org/2026/12/10/become-a-woman-in-stem-mentor-in-kenya-2026-apply-to-inspire-and-empower-the-next-generation-of-women-in-stem/ DEC 28
 - [ ] The University of Pretoria Postdoctoral Research Fellowship 2027 https://www.opportunitiesforafricans.com/the-university-of-pretoria-postdoctoral-research-fellowship-2027/ DEC 28
 - [ ] Institute for International and Comparative Law in Africa Postdoctoral Research Fellowship 2027 https://opportunitydesk.org/2026/12/11/icla-postdoctoral-research-fellowship-2027/ DEC 28
+- [ ] 10 Fully Funded Scholarship Closing in December 2026 https://oyaop.com/opportunity/scholarships-and-fellowships/10-fully-funded-scholarship-closing-in-december-2026/ DEC 11
+- [ ] Humboldt Residency Programme 2027 in Germany (Fully Funded) https://oyaop.com/opportunity/scholarships-and-fellowships/humboldt-residency-programme-2027-in-germany-fully-funded/ DEC 11
 
 </details>
 
