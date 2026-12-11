@@ -1515,6 +1515,8 @@ If you want to contribute, follow the instructions in the Contributing file
 - [ ] Humboldt Residency Programme 2027 in Germany (Fully Funded) https://oyaop.com/opportunity/scholarships-and-fellowships/humboldt-residency-programme-2027-in-germany-fully-funded/ DEC 11
 - [ ] The Petroleum Authority of Uganda Internship Programme 2027 https://www.opportunitiesforafricans.com/the-petroleum-authority-of-uganda-pau-internship-programme-2027/ DEC 11
 - [ ] Open Call: European and International Governance Programme 2027–2028 https://www2.fundsforngos.org/individuals/open-call-european-and-international-governance-programme-2027-2028-south-africa/ DEC 17
+- [ ] The Acumen Green RISE Africa Fellowship West Africa Fellowship 2027 https://www.opportunitiesforafricans.com/the-acumen-green-rise-africa-resilient-impact-through-sustainable-entrepreneurship-fellowship-west-africa-fellowship-2027/ DEC 19
+- [ ] YGS Conference in China 2027 | Fully Funded | YGS China https://scholarshipscorner.website/ygs-conference-china/ DEC 25
 
 </details>
 
