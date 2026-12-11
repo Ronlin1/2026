@@ -1508,6 +1508,8 @@ If you want to contribute, follow the instructions in the Contributing file
 - [ ] International Monetary Fund Research Analyst Program (RAP) 2027 https://opportunitydesk.org/2026/12/09/imf-research-analyst-program-2027/ DEC 27
 - [ ] ViiV Healthcare Positive Action Fund 2027: Momentum Paediatrics Grants of Up to £300,000 for Community-Base... https://opportunitiesforyouth.org/2026/12/10/viiv-healthcare-positive-action-fund-2027-momentum-paediatrics-grants-of-up-to-300000-for-community-based-hiv-programmes-in-africa/ DEC 21
 - [ ] The UN OHCHR Third Youth Human Rights Challenge 2026 https://www.opportunitiesforafricans.com/the-un-ohchr-third-youth-human-rights-challenge-2026-for-young-leaders-worldwide/ DEC 28
+- [ ] Become a Woman in STEM Mentor in Kenya 2026: Apply to Inspire and Empower the Next Generation of Women in STEM https://opportunitiesforyouth.org/2026/12/10/become-a-woman-in-stem-mentor-in-kenya-2026-apply-to-inspire-and-empower-the-next-generation-of-women-in-stem/ DEC 28
+- [ ] The University of Pretoria Postdoctoral Research Fellowship 2027 https://www.opportunitiesforafricans.com/the-university-of-pretoria-postdoctoral-research-fellowship-2027/ DEC 28
 
 </details>
 
