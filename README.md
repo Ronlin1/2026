@@ -1521,6 +1521,8 @@ If you want to contribute, follow the instructions in the Contributing file
 - [ ] L’Oréal Paris Women for Worth Award 2027: Win an AU$32,000 Grant, 12-Month Mentorship and Global Recognitio... https://opportunitiesforyouth.org/2026/12/11/loreal-paris-women-for-worth-award-2027-win-an-au32000-grant-12-month-mentorship-and-global-recognition-for-advancing-womens-empowermen/ DEC 28
 - [ ] The Pivot Academic Paid Research & Writing Opportunity 2026: Earn $300–$500 Per Research Report Through a F... https://opportunitiesforyouth.org/2026/12/11/the-pivot-academic-paid-research-writing-opportunity-2026-earn-300-500-per-research-report-through-a-fully-remote-freelance-opportunity/ DEC 28
 - [ ] UNCCD Youth Caucus Leadership Opportunities 2026: Applications Open for Thematic, Regional, Communications... https://opportunitiesforyouth.org/2026/12/11/unccd-youth-caucus-leadership-opportunities-2026-applications-open-for-thematic-regional-communications-and-partnerships-leaders-across-central-and-eastern-europe/ DEC 28
+- [ ] United Nations OHCHR Third Youth Human Rights Challenge 2026 https://opportunitydesk.org/2026/12/11/un-ohchr-third-youth-human-rights-challenge-2026/ DEC 28
+- [ ] Youth Climate Grants 2026: Get Up to $1,000 for Your Climate Action Project https://opportunitiesforyouth.org/2026/12/11/youth-climate-grants-2026-get-up-to-1000-for-your-climate-action-project/ DEC 28
 
 </details>
 
