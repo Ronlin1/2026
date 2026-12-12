@@ -1517,6 +1517,8 @@ If you want to contribute, follow the instructions in the Contributing file
 - [ ] Open Call: European and International Governance Programme 2027–2028 https://www2.fundsforngos.org/individuals/open-call-european-and-international-governance-programme-2027-2028-south-africa/ DEC 17
 - [ ] The Acumen Green RISE Africa Fellowship West Africa Fellowship 2027 https://www.opportunitiesforafricans.com/the-acumen-green-rise-africa-resilient-impact-through-sustainable-entrepreneurship-fellowship-west-africa-fellowship-2027/ DEC 19
 - [ ] YGS Conference in China 2027 | Fully Funded | YGS China https://scholarshipscorner.website/ygs-conference-china/ DEC 25
+- [ ] Food Security & Agriculture: New Grants for Innovation, Nutrition and Rural Development https://www2.fundsforngos.org/listing/food-security-agriculture-new-grants-for-innovation-nutrition-and-rural-development/ DEC 28
+- [ ] L’Oréal Paris Women for Worth Award 2027: Win an AU$32,000 Grant, 12-Month Mentorship and Global Recognitio... https://opportunitiesforyouth.org/2026/12/11/loreal-paris-women-for-worth-award-2027-win-an-au32000-grant-12-month-mentorship-and-global-recognition-for-advancing-womens-empowermen/ DEC 28
 
 </details>
 
