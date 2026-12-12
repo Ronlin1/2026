@@ -1519,6 +1519,8 @@ If you want to contribute, follow the instructions in the Contributing file
 - [ ] YGS Conference in China 2027 | Fully Funded | YGS China https://scholarshipscorner.website/ygs-conference-china/ DEC 25
 - [ ] Food Security & Agriculture: New Grants for Innovation, Nutrition and Rural Development https://www2.fundsforngos.org/listing/food-security-agriculture-new-grants-for-innovation-nutrition-and-rural-development/ DEC 28
 - [ ] L’Oréal Paris Women for Worth Award 2027: Win an AU$32,000 Grant, 12-Month Mentorship and Global Recognitio... https://opportunitiesforyouth.org/2026/12/11/loreal-paris-women-for-worth-award-2027-win-an-au32000-grant-12-month-mentorship-and-global-recognition-for-advancing-womens-empowermen/ DEC 28
+- [ ] The Pivot Academic Paid Research & Writing Opportunity 2026: Earn $300–$500 Per Research Report Through a F... https://opportunitiesforyouth.org/2026/12/11/the-pivot-academic-paid-research-writing-opportunity-2026-earn-300-500-per-research-report-through-a-fully-remote-freelance-opportunity/ DEC 28
+- [ ] UNCCD Youth Caucus Leadership Opportunities 2026: Applications Open for Thematic, Regional, Communications... https://opportunitiesforyouth.org/2026/12/11/unccd-youth-caucus-leadership-opportunities-2026-applications-open-for-thematic-regional-communications-and-partnerships-leaders-across-central-and-eastern-europe/ DEC 28
 
 </details>
 
