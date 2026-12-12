@@ -1525,6 +1525,8 @@ If you want to contribute, follow the instructions in the Contributing file
 - [ ] Youth Climate Grants 2026: Get Up to $1,000 for Your Climate Action Project https://opportunitiesforyouth.org/2026/12/11/youth-climate-grants-2026-get-up-to-1000-for-your-climate-action-project/ DEC 28
 - [ ] Stanford AI Governance Lab Policy Fellows Program 2027 (up to $115,000) https://opportunitydesk.org/2026/12/12/stanford-ai-governance-lab-policy-fellows-program-2027/ DEC 28
 - [ ] Third Youth Human Rights Challenge 2026 by UN OHCHR (Worldwide) https://oyaop.com/opportunity/competitions-and-awards/third-youth-human-rights-challenge-2026-by-un-ohchr-worldwide/ DEC 28
+- [ ] Yenching Global Symposium 2027: Fully Funded International Conference in China – Applications Open to All N... https://opportunitiesforyouth.org/2026/12/12/yenching-global-symposium-2027-fully-funded-international-conference-in-china-applications-open-to-all-nationalities/ DEC 25
+- [ ] L’Oréal Paris Women for Worth Awards 2027 https://opportunitydesk.org/2026/12/12/loreal-paris-women-for-worth-awards-2027/ DEC 28
 
 </details>
 
