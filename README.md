@@ -1527,6 +1527,7 @@ If you want to contribute, follow the instructions in the Contributing file
 - [ ] Third Youth Human Rights Challenge 2026 by UN OHCHR (Worldwide) https://oyaop.com/opportunity/competitions-and-awards/third-youth-human-rights-challenge-2026-by-un-ohchr-worldwide/ DEC 28
 - [ ] Yenching Global Symposium 2027: Fully Funded International Conference in China – Applications Open to All N... https://opportunitiesforyouth.org/2026/12/12/yenching-global-symposium-2027-fully-funded-international-conference-in-china-applications-open-to-all-nationalities/ DEC 25
 - [ ] L’Oréal Paris Women for Worth Awards 2027 https://opportunitydesk.org/2026/12/12/loreal-paris-women-for-worth-awards-2027/ DEC 28
+- [ ] Global Fund for Children Opens USD $40,000 Research Consultancy: Addressing Root Causes Outcomes Analysis S... https://opportunitiesforyouth.org/2026/12/13/global-fund-for-children-gfc-opens-usd-40000-research-consultancy-addressing-root-causes-arc-outcomes-analysis-study-in-south-asia-apply-by-19-december-2026/ DEC 16
 
 </details>
 
