@@ -1530,6 +1530,8 @@ If you want to contribute, follow the instructions in the Contributing file
 - [ ] Global Fund for Children Opens USD $40,000 Research Consultancy: Addressing Root Causes Outcomes Analysis S... https://opportunitiesforyouth.org/2026/12/13/global-fund-for-children-gfc-opens-usd-40000-research-consultancy-addressing-root-causes-arc-outcomes-analysis-study-in-south-asia-apply-by-19-december-2026/ DEC 16
 - [ ] The Public Interest Fellowship 2026–2027: Two-Year Fellowship Programme for Recent Graduates and Young Prof... https://opportunitiesforyouth.org/2026/12/13/the-public-interest-fellowship-tpif-2026-2027-two-year-fellowship-programme-for-recent-graduates-and-young-professionals-in-washington-dc-and-new-york/ DEC 13
 - [ ] Open Call for Youth Leadership Program 2027 (Zambia) https://www2.fundsforngos.org/hiv-and-aids/open-call-for-youth-leadership-program-2027-zambia/ DEC 28
+- [ ] ILO Internship 2026 in Bangladesh: Reintegration for Migrant Workers Project | Six-Month Internship with Mo... https://opportunitiesforyouth.org/2026/12/14/ilo-internship-2026-in-bangladesh-reintegration-for-migrant-workers-project-six-month-internship-with-monthly-stipend/ DEC 14
+- [ ] IMF Economist Job in Shanghai, China 2026: International Monetary Fund Opens Research Position for PhD Econ... https://opportunitiesforyouth.org/2026/12/14/imf-economist-job-in-shanghai-china-2026-international-monetary-fund-opens-research-position-for-phd-economists-apply-now/ DEC 14
 
 </details>
 
