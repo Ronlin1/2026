@@ -1529,6 +1529,7 @@ If you want to contribute, follow the instructions in the Contributing file
 - [ ] L’Oréal Paris Women for Worth Awards 2027 https://opportunitydesk.org/2026/12/12/loreal-paris-women-for-worth-awards-2027/ DEC 28
 - [ ] Global Fund for Children Opens USD $40,000 Research Consultancy: Addressing Root Causes Outcomes Analysis S... https://opportunitiesforyouth.org/2026/12/13/global-fund-for-children-gfc-opens-usd-40000-research-consultancy-addressing-root-causes-arc-outcomes-analysis-study-in-south-asia-apply-by-19-december-2026/ DEC 16
 - [ ] The Public Interest Fellowship 2026–2027: Two-Year Fellowship Programme for Recent Graduates and Young Prof... https://opportunitiesforyouth.org/2026/12/13/the-public-interest-fellowship-tpif-2026-2027-two-year-fellowship-programme-for-recent-graduates-and-young-professionals-in-washington-dc-and-new-york/ DEC 13
+- [ ] Open Call for Youth Leadership Program 2027 (Zambia) https://www2.fundsforngos.org/hiv-and-aids/open-call-for-youth-leadership-program-2027-zambia/ DEC 28
 
 </details>
 
