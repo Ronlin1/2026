@@ -1536,6 +1536,8 @@ If you want to contribute, follow the instructions in the Contributing file
 - [ ] Submissions Open: Meri Kahani Aur Mera Gantantra Competition (India) https://www2.fundsforngos.org/fellowships/submissions-open-meri-kahani-aur-mera-gantantra-competition-india/ DEC 17
 - [ ] Caring to Survive Research Project for Creative Practitioners (Ukraine) https://www2.fundsforngos.org/cat/call-for-application-caring-to-survive-research-project-for-creative-practitioners-ukraine/ DEC 15
 - [ ] Call for Proposals: Master’s and PhD Scholarships in Public Health https://www2.fundsforngos.org/fellowships/call-for-proposals-masters-and-phd-scholarships-in-public-health/ DEC 28
+- [ ] Canada Fund for Local Initiatives – Sri Lanka and Maldives 2027 https://opportunitydesk.org/2026/12/15/canada-fund-for-local-initiatives-sri-lanka-and-maldives-2027/ DEC 21
+- [ ] The Digital Opportunity Trust Rwanda Youth Leadership Program 2027/2028 https://www.opportunitiesforafricans.com/the-digital-opportunity-trust-dot-rwanda-youth-leadership-program-2027-2028/ DEC 25
 
 </details>
 
