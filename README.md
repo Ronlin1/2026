@@ -1538,6 +1538,7 @@ If you want to contribute, follow the instructions in the Contributing file
 - [ ] Call for Proposals: Master’s and PhD Scholarships in Public Health https://www2.fundsforngos.org/fellowships/call-for-proposals-masters-and-phd-scholarships-in-public-health/ DEC 28
 - [ ] Canada Fund for Local Initiatives – Sri Lanka and Maldives 2027 https://opportunitydesk.org/2026/12/15/canada-fund-for-local-initiatives-sri-lanka-and-maldives-2027/ DEC 21
 - [ ] The Digital Opportunity Trust Rwanda Youth Leadership Program 2027/2028 https://www.opportunitiesforafricans.com/the-digital-opportunity-trust-dot-rwanda-youth-leadership-program-2027-2028/ DEC 25
+- [ ] Copper Rose Zambia Youth Leadership Program 2027: Applications Open for Young Graduates | Fully Funded Trai... https://opportunitiesforyouth.org/2026/12/14/copper-rose-zambia-youth-leadership-program-2027-applications-open-for-young-graduates-fully-funded-training-digital-skills-and-six-month-community-placement/ DEC 28
 
 </details>
 
