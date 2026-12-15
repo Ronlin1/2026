@@ -1534,6 +1534,8 @@ If you want to contribute, follow the instructions in the Contributing file
 - [ ] IMF Economist Job in Shanghai, China 2026: International Monetary Fund Opens Research Position for PhD Econ... https://opportunitiesforyouth.org/2026/12/14/imf-economist-job-in-shanghai-china-2026-international-monetary-fund-opens-research-position-for-phd-economists-apply-now/ DEC 14
 - [ ] Open Call: The People’s Constitution Video Making Contest (India) https://www2.fundsforngos.org/fellowships/open-call-the-peoples-constitution-video-making-contest-india/ DEC 17
 - [ ] Submissions Open: Meri Kahani Aur Mera Gantantra Competition (India) https://www2.fundsforngos.org/fellowships/submissions-open-meri-kahani-aur-mera-gantantra-competition-india/ DEC 17
+- [ ] Caring to Survive Research Project for Creative Practitioners (Ukraine) https://www2.fundsforngos.org/cat/call-for-application-caring-to-survive-research-project-for-creative-practitioners-ukraine/ DEC 15
+- [ ] Call for Proposals: Master’s and PhD Scholarships in Public Health https://www2.fundsforngos.org/fellowships/call-for-proposals-masters-and-phd-scholarships-in-public-health/ DEC 28
 
 </details>
 
