@@ -1532,6 +1532,8 @@ If you want to contribute, follow the instructions in the Contributing file
 - [ ] Open Call for Youth Leadership Program 2027 (Zambia) https://www2.fundsforngos.org/hiv-and-aids/open-call-for-youth-leadership-program-2027-zambia/ DEC 28
 - [ ] ILO Internship 2026 in Bangladesh: Reintegration for Migrant Workers Project | Six-Month Internship with Mo... https://opportunitiesforyouth.org/2026/12/14/ilo-internship-2026-in-bangladesh-reintegration-for-migrant-workers-project-six-month-internship-with-monthly-stipend/ DEC 14
 - [ ] IMF Economist Job in Shanghai, China 2026: International Monetary Fund Opens Research Position for PhD Econ... https://opportunitiesforyouth.org/2026/12/14/imf-economist-job-in-shanghai-china-2026-international-monetary-fund-opens-research-position-for-phd-economists-apply-now/ DEC 14
+- [ ] Open Call: The People’s Constitution Video Making Contest (India) https://www2.fundsforngos.org/fellowships/open-call-the-peoples-constitution-video-making-contest-india/ DEC 17
+- [ ] Submissions Open: Meri Kahani Aur Mera Gantantra Competition (India) https://www2.fundsforngos.org/fellowships/submissions-open-meri-kahani-aur-mera-gantantra-competition-india/ DEC 17
 
 </details>
 
