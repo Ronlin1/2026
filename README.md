@@ -1541,6 +1541,8 @@ If you want to contribute, follow the instructions in the Contributing file
 - [ ] Copper Rose Zambia Youth Leadership Program 2027: Applications Open for Young Graduates | Fully Funded Trai... https://opportunitiesforyouth.org/2026/12/14/copper-rose-zambia-youth-leadership-program-2027-applications-open-for-young-graduates-fully-funded-training-digital-skills-and-six-month-community-placement/ DEC 28
 - [ ] Gender Justice Organizing Fund 2026: Apply for $10,000 Bread & Roses Community Fund Grants for Community Or... https://opportunitiesforyouth.org/2026/12/15/gender-justice-organizing-fund-2026-apply-for-10000-bread-roses-community-fund-grants-for-community-organizing-groups/ DEC 18
 - [ ] Digital Opportunity Trust (DOT) Rwanda Youth Leadership Program 2027-2028 https://opportunitydesk.org/2026/12/16/dot-rwanda-youth-leadership-program-2027-2028/ DEC 25
+- [ ] GEF Small Grants Programme (Seychelles) https://www2.fundsforngos.org/fellowships/apply-now-for-gef-small-grants-programme-seychelles/ DEC 18
+- [ ] CFAs: Wallenberg-NTU Presidential Postdoctoral Fellowship https://www2.fundsforngos.org/cat/cfas-wallenberg-ntu-presidential-postdoctoral-fellowship/ DEC 28
 
 </details>
 
