@@ -1543,6 +1543,8 @@ If you want to contribute, follow the instructions in the Contributing file
 - [ ] Digital Opportunity Trust (DOT) Rwanda Youth Leadership Program 2027-2028 https://opportunitydesk.org/2026/12/16/dot-rwanda-youth-leadership-program-2027-2028/ DEC 25
 - [ ] GEF Small Grants Programme (Seychelles) https://www2.fundsforngos.org/fellowships/apply-now-for-gef-small-grants-programme-seychelles/ DEC 18
 - [ ] CFAs: Wallenberg-NTU Presidential Postdoctoral Fellowship https://www2.fundsforngos.org/cat/cfas-wallenberg-ntu-presidential-postdoctoral-fellowship/ DEC 28
+- [ ] Women’s Entrepreneurship EXPO 2026: Open Call for Volunteer Mentors – Support Women Entrepreneurs and Share... https://opportunitiesforyouth.org/2026/12/16/womens-entrepreneurship-expo-2026-open-call-for-volunteer-mentors-support-women-entrepreneurs-and-share-your-professional-expertise/ DEC 25
+- [ ] SP Group–NTU Postdoctoral Research Fellowship https://www2.fundsforngos.org/fellowships/call-for-applications-sp-group-ntu-postdoctoral-research-fellowship/ DEC 28
 
 </details>
 
