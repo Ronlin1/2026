@@ -1546,6 +1546,8 @@ If you want to contribute, follow the instructions in the Contributing file
 - [ ] Women’s Entrepreneurship EXPO 2026: Open Call for Volunteer Mentors – Support Women Entrepreneurs and Share... https://opportunitiesforyouth.org/2026/12/16/womens-entrepreneurship-expo-2026-open-call-for-volunteer-mentors-support-women-entrepreneurs-and-share-your-professional-expertise/ DEC 25
 - [ ] SP Group–NTU Postdoctoral Research Fellowship https://www2.fundsforngos.org/fellowships/call-for-applications-sp-group-ntu-postdoctoral-research-fellowship/ DEC 28
 - [ ] UNESCO Junior Professional Officer Programme 2027 in the Netherlands: P-2 Position in Artificial Intelligen... https://opportunitiesforyouth.org/2026/12/16/unesco-junior-professional-officer-jpo-programme-2027-in-the-netherlands-p-2-position-in-artificial-intelligence-youth-and-digital-environments/ DEC 17
+- [ ] AIM Safety Fellowship 2027 https://opportunitydesk.org/2026/12/17/aim-safety-fellowship-2027/ DEC 17
+- [ ] Global Resilience Partnership Programme Officer Job 2027: Apply for a Remote International Opportunity in C... https://opportunitiesforyouth.org/2026/12/17/global-resilience-partnership-grp-programme-officer-job-2027-apply-for-a-remote-international-opportunity-in-climate-resilience-innovation-ai-and-grant-management/ DEC 18
 
 </details>
 
