@@ -1548,6 +1548,8 @@ If you want to contribute, follow the instructions in the Contributing file
 - [ ] UNESCO Junior Professional Officer Programme 2027 in the Netherlands: P-2 Position in Artificial Intelligen... https://opportunitiesforyouth.org/2026/12/16/unesco-junior-professional-officer-jpo-programme-2027-in-the-netherlands-p-2-position-in-artificial-intelligence-youth-and-digital-environments/ DEC 17
 - [ ] AIM Safety Fellowship 2027 https://opportunitydesk.org/2026/12/17/aim-safety-fellowship-2027/ DEC 17
 - [ ] Global Resilience Partnership Programme Officer Job 2027: Apply for a Remote International Opportunity in C... https://opportunitiesforyouth.org/2026/12/17/global-resilience-partnership-grp-programme-officer-job-2027-apply-for-a-remote-international-opportunity-in-climate-resilience-innovation-ai-and-grant-management/ DEC 18
+- [ ] Fifth Art Production Fund Open Call (Türkiye) https://www2.fundsforngos.org/fellowships/apply-now-for-fifth-art-production-fund-open-call-turkiye/ DEC 19
+- [ ] Sara Blakely Next-Gen Intensive 2027 https://opportunitydesk.org/2026/12/17/sara-blakely-next-gen-intensive-2027/ DEC 28
 
 </details>
 
