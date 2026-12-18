@@ -1550,6 +1550,8 @@ If you want to contribute, follow the instructions in the Contributing file
 - [ ] Global Resilience Partnership Programme Officer Job 2027: Apply for a Remote International Opportunity in C... https://opportunitiesforyouth.org/2026/12/17/global-resilience-partnership-grp-programme-officer-job-2027-apply-for-a-remote-international-opportunity-in-climate-resilience-innovation-ai-and-grant-management/ DEC 18
 - [ ] Fifth Art Production Fund Open Call (Türkiye) https://www2.fundsforngos.org/fellowships/apply-now-for-fifth-art-production-fund-open-call-turkiye/ DEC 19
 - [ ] Sara Blakely Next-Gen Intensive 2027 https://opportunitydesk.org/2026/12/17/sara-blakely-next-gen-intensive-2027/ DEC 28
+- [ ] WHO Internship 2027 in Switzerland: Performance, Financing and Delivery – A 24-Week Opportunity in Global H... https://opportunitiesforyouth.org/2026/12/17/who-internship-2027-in-switzerland-performance-financing-and-delivery-a-24-week-opportunity-in-global-health-policy-and-health-economics/ DEC 19
+- [ ] WiDS Scholarship and CGAI Fellowship 2027 https://opportunitydesk.org/2026/12/18/wids-scholarship-and-cgai-fellowship-2027/ DEC 28
 
 </details>
 
