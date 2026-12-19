@@ -1553,6 +1553,7 @@ If you want to contribute, follow the instructions in the Contributing file
 - [ ] WHO Internship 2027 in Switzerland: Performance, Financing and Delivery – A 24-Week Opportunity in Global H... https://opportunitiesforyouth.org/2026/12/17/who-internship-2027-in-switzerland-performance-financing-and-delivery-a-24-week-opportunity-in-global-health-policy-and-health-economics/ DEC 19
 - [ ] WiDS Scholarship and CGAI Fellowship 2027 https://opportunitydesk.org/2026/12/18/wids-scholarship-and-cgai-fellowship-2027/ DEC 28
 - [ ] M3 Fellowship 2027 in London, UK (Fully Funded AI Security Fellowship) https://oyaop.com/opportunity/scholarships-and-fellowships/m3-fellowship-2027-in-london-uk-fully-funded-ai-security-fellowship/ DEC 18
+- [ ] Genusian Scholarship 2027 in Indonesia (Fully Funded) https://opportunityportal.info/genusian-scholarship-2027/ DEC 28
 
 </details>
 
