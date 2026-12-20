@@ -1555,6 +1555,8 @@ If you want to contribute, follow the instructions in the Contributing file
 - [ ] M3 Fellowship 2027 in London, UK (Fully Funded AI Security Fellowship) https://oyaop.com/opportunity/scholarships-and-fellowships/m3-fellowship-2027-in-london-uk-fully-funded-ai-security-fellowship/ DEC 18
 - [ ] Genusian Scholarship 2027 in Indonesia (Fully Funded) https://opportunityportal.info/genusian-scholarship-2027/ DEC 28
 - [ ] Chang Gung University Scholarship in Taiwan 2027 (Fully Funded) https://opportunityportal.info/chang-gung-university-scholarship/ DEC 26
+- [ ] Sara Blakely Next-Gen Intensive 2027 in the USA – Summer Entrepreneurship Programme https://oyaop.com/opportunity/exchange-programs/sara-blakely-next-gen-intensive-2027-in-the-usa-summer-entrepreneurship-programme/ DEC 28
+- [ ] WiDS Scholarship and CGAI Fellowship 2027 in Canada – Up to CAD $10,000 https://oyaop.com/opportunity/scholarships-and-fellowships/wids-scholarship-and-cgai-fellowship-2027-in-canada-up-to-cad-10000/ DEC 28
 
 </details>
 
