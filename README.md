@@ -1554,6 +1554,7 @@ If you want to contribute, follow the instructions in the Contributing file
 - [ ] WiDS Scholarship and CGAI Fellowship 2027 https://opportunitydesk.org/2026/12/18/wids-scholarship-and-cgai-fellowship-2027/ DEC 28
 - [ ] M3 Fellowship 2027 in London, UK (Fully Funded AI Security Fellowship) https://oyaop.com/opportunity/scholarships-and-fellowships/m3-fellowship-2027-in-london-uk-fully-funded-ai-security-fellowship/ DEC 18
 - [ ] Genusian Scholarship 2027 in Indonesia (Fully Funded) https://opportunityportal.info/genusian-scholarship-2027/ DEC 28
+- [ ] Chang Gung University Scholarship in Taiwan 2027 (Fully Funded) https://opportunityportal.info/chang-gung-university-scholarship/ DEC 26
 
 </details>
 
