@@ -1557,6 +1557,8 @@ If you want to contribute, follow the instructions in the Contributing file
 - [ ] Chang Gung University Scholarship in Taiwan 2027 (Fully Funded) https://opportunityportal.info/chang-gung-university-scholarship/ DEC 26
 - [ ] Sara Blakely Next-Gen Intensive 2027 in the USA – Summer Entrepreneurship Programme https://oyaop.com/opportunity/exchange-programs/sara-blakely-next-gen-intensive-2027-in-the-usa-summer-entrepreneurship-programme/ DEC 28
 - [ ] WiDS Scholarship and CGAI Fellowship 2027 in Canada – Up to CAD $10,000 https://oyaop.com/opportunity/scholarships-and-fellowships/wids-scholarship-and-cgai-fellowship-2027-in-canada-up-to-cad-10000/ DEC 28
+- [ ] Strengthening Migrant Workers’ Collective Voice and Protection of Labour Rights https://www2.fundsforngos.org/fellowships/apply-now-for-strengthening-migrant-workers-collective-voice-and-protection-of-labour-rights-thailand/ DEC 25
+- [ ] Call for Proposals: Strengthening Civil Society, Inclusive Dialogue and Women’s Participation in Peacebuilding https://www2.fundsforngos.org/fellowships/call-for-proposals-strengthening-civil-society-inclusive-dialogue-and-womens-participation-in-peacebuilding-kyrgyzstan/ DEC 28
 
 </details>
 
