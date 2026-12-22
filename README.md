@@ -1559,6 +1559,8 @@ If you want to contribute, follow the instructions in the Contributing file
 - [ ] WiDS Scholarship and CGAI Fellowship 2027 in Canada – Up to CAD $10,000 https://oyaop.com/opportunity/scholarships-and-fellowships/wids-scholarship-and-cgai-fellowship-2027-in-canada-up-to-cad-10000/ DEC 28
 - [ ] Strengthening Migrant Workers’ Collective Voice and Protection of Labour Rights https://www2.fundsforngos.org/fellowships/apply-now-for-strengthening-migrant-workers-collective-voice-and-protection-of-labour-rights-thailand/ DEC 25
 - [ ] Call for Proposals: Strengthening Civil Society, Inclusive Dialogue and Women’s Participation in Peacebuilding https://www2.fundsforngos.org/fellowships/call-for-proposals-strengthening-civil-society-inclusive-dialogue-and-womens-participation-in-peacebuilding-kyrgyzstan/ DEC 28
+- [ ] UNESCO Chair on Health, Race and Human Rights Student Fellowship 2027: International Research Fellowship fo... https://opportunitiesforyouth.org/2026/12/22/unesco-chair-on-health-race-and-human-rights-student-fellowship-2027-international-research-fellowship-for-undergraduate-graduate-and-professional-students/ DEC 22
+- [ ] UNIDIR Research Assistant Job 2027 in Geneva, Switzerland: Apply for a 12-Month Full-Time United Nations Op... https://opportunitiesforyouth.org/2026/12/22/unidir-research-assistant-job-2027-in-geneva-switzerland-apply-for-a-12-month-full-time-united-nations-opportunity/ DEC 27
 
 </details>
 
