@@ -1562,6 +1562,7 @@ If you want to contribute, follow the instructions in the Contributing file
 - [ ] UNESCO Chair on Health, Race and Human Rights Student Fellowship 2027: International Research Fellowship fo... https://opportunitiesforyouth.org/2026/12/22/unesco-chair-on-health-race-and-human-rights-student-fellowship-2027-international-research-fellowship-for-undergraduate-graduate-and-professional-students/ DEC 22
 - [ ] UNIDIR Research Assistant Job 2027 in Geneva, Switzerland: Apply for a 12-Month Full-Time United Nations Op... https://opportunitiesforyouth.org/2026/12/22/unidir-research-assistant-job-2027-in-geneva-switzerland-apply-for-a-12-month-full-time-united-nations-opportunity/ DEC 27
 - [ ] WTO Ethics, Risk and Compliance Internship 2027 in Switzerland – Apply for a 6-Month International Internsh... https://opportunitiesforyouth.org/2026/12/22/wto-ethics-risk-and-compliance-internship-2027-in-switzerland-apply-for-a-6-month-international-internship-in-geneva/ DEC 28
+- [ ] The Access Bank Entry-Level Graduate Trainee Program 2027 https://www.opportunitiesforafricans.com/the-access-bank-entry-level-graduate-trainee-program-eltp-retail-2027/ DEC 24
 
 </details>
 
